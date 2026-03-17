@@ -1,0 +1,912 @@
+<!-- ======================================================================
+🌐 HTML (HyperText Markup Language) - The structure of the website
+======================================================================
+This file contains the actual content of the website — the text, images, 
+and buttons. It loads the 'style.css' file to make it look pretty, 
+and the 'script.js' file to make it interactive!
+====================================================================== -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>STEMROBO Robotics Curriculum Guide – Grade 1 to 12</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- 
+  ==============================================
+  1. HERO SECTION (The Big Title Area) 
+  ==============================================
+  This is the very first thing people see when they open the website.
+-->
+<section class="hero">
+  <div class="hero-badge">STEMROBO • Complete Curriculum Guide</div>
+  <h1>
+    <span class="hl1">Robotics</span> &<br>
+    <span class="hl2">STEM</span> Learning<br>
+    Grade 1 → 12
+  </h1>
+  <p class="hero-sub">A complete, beginner-friendly breakdown of every grade, kit, project, and learning outcome — explained simply so anyone can start.</p>
+  <div class="hero-stats">
+    <div class="stat"><div class="stat-num">12</div><div class="stat-label">Grades Covered</div></div>
+    <div class="stat"><div class="stat-num">6+</div><div class="stat-label">Kit Types Used</div></div>
+    <div class="stat"><div class="stat-num">500+</div><div class="stat-label">Activities</div></div>
+    <div class="stat"><div class="stat-num">4</div><div class="stat-label">Projects/Year</div></div>
+  </div>
+</section>
+
+<!-- 
+  ==============================================
+  2. NAVIGATION BAR
+  ==============================================
+  This is the menu that sticks to the top of the screen. 
+  It contains links that jump to different parts of the page.
+-->
+<nav class="grade-nav">
+  <div class="grade-nav-inner">
+    <a href="#overview">Overview</a>
+    <a href="#roadmap">Your Roadmap</a>
+    <a href="#tips">Expert Tips</a>
+    <a href="#g1">Grade 1</a><a href="#g2">Grade 2</a><a href="#g3">Grade 3</a>
+    <a href="#g4">Grade 4</a><a href="#g5">Grade 5</a><a href="#g6">Grade 6</a>
+    <a href="#g7">Grade 7</a><a href="#g8">Grade 8</a><a href="#g9">Grade 9</a>
+    <a href="#g10">Grade 10</a><a href="#g11">Grade 11</a><a href="#g12">Grade 12</a>
+  </div>
+</nav>
+
+<!-- 
+  ==============================================
+  3. OVERVIEW SECTION 
+  ==============================================
+  This shows a summary grid of what you learn in the different levels.
+-->
+<section class="overview-section">
+<div class="section" id="overview">
+  <div class="section-eyebrow">Big Picture</div>
+  <h2 class="section-title">What Does Each Grade Learn?</h2>
+  <p class="section-sub">Here's a simple bird's-eye view. Think of it as a journey from building toy-like models all the way to programming AI robots.</p>
+  <div class="overview-grid">
+    <div class="overview-cell">
+      <div class="grade-tag">Grade 1–2</div>
+      <h4>🧱 Build & Explore</h4>
+      <p>Build simple models like bikes, chairs, rockets using colorful linking blocks. Learn what a robot is. No coding yet — pure hands-on fun.</p>
+      <div class="kit-pills">
+        <span class="kit-pill c1">Linkage Box</span>
+        <span class="kit-pill c1">Smart Circuit</span>
+        <span class="kit-pill c1">Scratch</span>
+      </div>
+    </div>
+    <div class="overview-cell">
+      <div class="grade-tag">Grade 3–4</div>
+      <h4>⚙️ Gears & Circuits</h4>
+      <p>Introduce real mechanical parts — gears, motors, wheels. Start building moving robots. Learn basic electricity with paper circuits.</p>
+      <div class="kit-pills">
+        <span class="kit-pill c2">Mechatron</span>
+        <span class="kit-pill c2">Paper Circuit</span>
+        <span class="kit-pill c2">Micro:Bit</span>
+      </div>
+    </div>
+    <div class="overview-cell">
+      <div class="grade-tag">Grade 5–6</div>
+      <h4>🔌 Electronics & Coding</h4>
+      <p>Learn real electronics — switches, sensors, LEDs. Start coding with Scratch and Python. Use Micro:Bit boards. Build robots that sense surroundings.</p>
+      <div class="kit-pills">
+        <span class="kit-pill c3">Tinker Orbits</span>
+        <span class="kit-pill c3">STEMBOT</span>
+        <span class="kit-pill c3">3D Pen</span>
+      </div>
+    </div>
+    <div class="overview-cell">
+      <div class="grade-tag">Grade 7–8</div>
+      <h4>🤖 Arduino & Real Robots</h4>
+      <p>Arduino microcontroller — the brain of most hobby robots. Build obstacle avoiders, line followers, smart systems. Real breadboard electronics.</p>
+      <div class="kit-pills">
+        <span class="kit-pill c4">Arduino Kit</span>
+        <span class="kit-pill c4">Pick & Place</span>
+        <span class="kit-pill c4">3D Printer</span>
+      </div>
+    </div>
+    <div class="overview-cell">
+      <div class="grade-tag">Grade 9–10</div>
+      <h4>🚗 Advanced Robotics</h4>
+      <p>More complex robots — dancing bots, Bluetooth-controlled cars, smart parking. Deeper Python programming, AI basics introduced.</p>
+      <div class="kit-pills">
+        <span class="kit-pill c5">4-Wheel Kit</span>
+        <span class="kit-pill c5">Arduino Adv.</span>
+        <span class="kit-pill c5">AI Connect</span>
+      </div>
+    </div>
+    <div class="overview-cell">
+      <div class="grade-tag">Grade 11–12</div>
+      <h4>🧠 AI & Smart Systems</h4>
+      <p>Logic gates, servo motors, machine learning. Robots that detect gestures, poses, voice. Traffic light controllers, AI image detection.</p>
+      <div class="kit-pills">
+        <span class="kit-pill c1">STEMBOT</span>
+        <span class="kit-pill c1">AI Connect</span>
+        <span class="kit-pill c1">ML Models</span>
+      </div>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- ROADMAP -->
+<div class="section" id="roadmap">
+  <div class="section-eyebrow">Learning Journey</div>
+  <h2 class="section-title">Your Step-by-Step Roadmap</h2>
+  <p class="section-sub">If I were guiding a student from zero — here's exactly how I'd think about it, phase by phase.</p>
+  <div class="roadmap">
+    <div class="roadmap-item">
+      <div class="roadmap-dot" style="background:#00e5ff"></div>
+      <div class="roadmap-phase" style="color:#00e5ff">Phase 1 · Grade 1–2</div>
+      <div class="roadmap-title">Spark Curiosity — No Pressure, Just Play</div>
+      <div class="roadmap-desc">The goal here is NOT to teach robotics — it's to make the child LOVE building things. Use Linkage Boxes to make bikes, swings, rockets. If they're excited after this phase, you've won. Don't rush to coding. Let them ask "how does this move?" naturally.</div>
+    </div>
+    <div class="roadmap-item">
+      <div class="roadmap-dot" style="background:#22c55e"></div>
+      <div class="roadmap-phase" style="color:#22c55e">Phase 2 · Grade 3–4</div>
+      <div class="roadmap-title">Introduce "WHY it Moves" — Gears, Motors, Electricity</div>
+      <div class="roadmap-desc">Now explain the science behind movement. Gears multiply force. Motors convert electricity to motion. Use the Mechatron kit to build a Robo Car and Robo Crane. Then use Paper Circuits to make lights glow. This is when "ohh!" moments happen. Micro:Bit introduces visual coding — drag and drop, no typing needed.</div>
+    </div>
+    <div class="roadmap-item">
+      <div class="roadmap-dot" style="background:#f59e0b"></div>
+      <div class="roadmap-phase" style="color:#f59e0b">Phase 3 · Grade 5–6</div>
+      <div class="roadmap-title">First Real Coding — Sensors Meet Software</div>
+      <div class="roadmap-desc">Tinker Orbits is a kit with sensors (LDR, IR, laser). Students program these with block-based code to create a "Smart Morning Alarm" or an "Automatic Fan". This is the critical phase — if a student masters sensors + basic coding here, everything after becomes much easier. Scratch and basic Python start here too.</div>
+    </div>
+    <div class="roadmap-item">
+      <div class="roadmap-dot" style="background:#a855f7"></div>
+      <div class="roadmap-phase" style="color:#a855f7">Phase 4 · Grade 7–8</div>
+      <div class="roadmap-title">Arduino — The Robot Brain</div>
+      <div class="roadmap-desc">Arduino UNO is a small computer you program with code. You connect sensors, LEDs, motors to it. Students build: Obstacle Avoider Car (avoids walls), Line Follower Robot (follows a black line), Pick and Place Tank (robotic arm). This phase is where real engineering begins. Breadboard skills are built here — essential for life.</div>
+    </div>
+    <div class="roadmap-item">
+      <div class="roadmap-dot" style="background:#ff6b35"></div>
+      <div class="roadmap-phase" style="color:#ff6b35">Phase 5 · Grade 9–10</div>
+      <div class="roadmap-title">Complex Systems — Bluetooth, AI, 3D Printing</div>
+      <div class="roadmap-desc">Control robots from your phone via Bluetooth. Build a Dancing Robot that moves on a path. Use 3D printer with TinkerCAD to design and print objects. Introduction to AI detection (face masks, animals, poses). This phase prepares for college-level projects.</div>
+    </div>
+    <div class="roadmap-item">
+      <div class="roadmap-dot" style="background:#00e5ff"></div>
+      <div class="roadmap-phase" style="color:#00e5ff">Phase 6 · Grade 11–12</div>
+      <div class="roadmap-title">AI & Machine Learning — Future-Ready Engineering</div>
+      <div class="roadmap-desc">Logic gates, servo motor control, voice-controlled robots, gesture-controlled robots, traffic light AI. Students train ML models and deploy them on robots. This is college-competitive work. By Grade 12, a student can build a smart robot that thinks.</div>
+    </div>
+  </div>
+</div>
+
+<!-- TIPS -->
+<section class="tips-section">
+<div class="section" id="tips">
+  <div class="section-eyebrow">Expert Guidance</div>
+  <h2 class="section-title">My Honest Advice for You</h2>
+  <p class="section-sub">If I were in robotics and you asked me what to actually do — here's what I'd tell you.</p>
+  <div class="tips-grid">
+    <div class="tip-card">
+      <div class="tip-icon">🎯</div>
+      <h3>Don't Skip Grades</h3>
+      <p>The curriculum builds on itself. Grade 3 gears knowledge is NEEDED for Grade 7 Arduino motors. Skipping ahead without foundations causes frustration. Follow the sequence.</p>
+    </div>
+    <div class="tip-card">
+      <div class="tip-icon">🔌</div>
+      <h3>Best Kit to Start With</h3>
+      <p>For absolute beginners, the <strong style="color:#00e5ff">Linkage Box (Fun Linker)</strong> is perfect. No electricity, no coding — just snapping pieces. For older starters (Grade 6+), jump straight to <strong style="color:#00e5ff">Tinker Orbits</strong>.</p>
+    </div>
+    <div class="tip-card">
+      <div class="tip-icon">💻</div>
+      <h3>Coding Path: Start Scratch → Python → Arduino</h3>
+      <p>Scratch (visual blocks) → Python (text coding) → Arduino C++ (hardware coding). This is the best order. Don't start with Arduino C++ directly — it's overwhelming without the others first.</p>
+    </div>
+    <div class="tip-card">
+      <div class="tip-icon">🏆</div>
+      <h3>The 3 Most Important Kits Overall</h3>
+      <p><strong style="color:#22c55e">1. Micro:Bit</strong> — easiest physical computer for kids. <strong style="color:#f59e0b">2. Arduino Robotics Kit</strong> — most powerful and industry-standard. <strong style="color:#a855f7">3. STEMBOT</strong> — best all-in-one robot for learning sensors + AI.</p>
+    </div>
+    <div class="tip-card">
+      <div class="tip-icon">🧪</div>
+      <h3>Do Every Quiz & Project</h3>
+      <p>Each grade has 4 Projects tied to UN Sustainable Development Goals (climate, health, industry). These aren't optional — they're the real learning. Theory without projects = forgetting within weeks.</p>
+    </div>
+    <div class="tip-card">
+      <div class="tip-icon">🚀</div>
+      <h3>Career This Leads To</h3>
+      <p>By Grade 12: Robotics Engineer, Embedded Systems Developer, AI/ML Engineer, IoT Developer, Drone Engineer, Mechatronics Engineer. These are among the highest-paying tech careers today.</p>
+    </div>
+    <div class="tip-card">
+      <div class="tip-icon">📱</div>
+      <h3>Free Tools to Practice At Home</h3>
+      <p><strong style="color:#00e5ff">Scratch.mit.edu</strong> — free coding. <strong style="color:#00e5ff">TinkerCAD.com</strong> — free 3D design. <strong style="color:#00e5ff">MakeCode.com</strong> — free Micro:Bit programming. Use these even without the physical kits.</p>
+    </div>
+    <div class="tip-card">
+      <div class="tip-icon">⚠️</div>
+      <h3>Common Mistake to Avoid</h3>
+      <p>Students often focus only on building hardware and ignore the programming. In real robotics, software is 70% of the work. Make sure equal time is given to coding every session.</p>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- 
+  ==============================================
+  4. GRADE SECTIONS
+  ==============================================
+  Below are the individual sections for each grade level.
+  Each section has a Title, a description, and a grid of "Module Cards" 
+  explaining exactly what kits and projects are used in that grade!
+-->
+<!-- =========== GRADE 1 =========== -->
+<section class="grade-section">
+<div class="section" id="g1">
+  <div class="grade-header">
+    <div class="grade-title-wrap">
+      <div class="grade-label">Level One</div>
+      <h2 class="grade-title">Grade 1</h2>
+    </div>
+    <div class="grade-line"></div>
+    <span class="grade-badge c1">🧱 Explore & Build</span>
+  </div>
+
+  <p style="color:var(--muted);margin-bottom:30px;font-size:0.9rem;">
+    <strong style="color:var(--white)">What's happening here?</strong> Grade 1 is all about curiosity. Kids build simple 3D models using colorful snap-together pieces called Linkage Boxes. They learn what a robot is, what it can and cannot do. No coding, no electricity — just hands, eyes, and imagination. Think of it like very advanced LEGOs with a purpose.
+  </p>
+
+  <div class="modules-grid">
+    <div class="module-card bg1">
+      <div class="module-header">
+        <div>
+          <div class="module-name">🤖 Robotics Introduction</div>
+          <div class="module-desc">What is a robot? What can robots do? What can't they do? How are they different from machines? Real-world examples: robots in factories, hospitals, entertainment.</div>
+        </div>
+        <span class="module-kit c1">Intro</span>
+      </div>
+      <div class="module-outcomes">
+        <span class="outcome-tag">Understanding robots</span>
+        <span class="outcome-tag">Real-world applications</span>
+        <span class="outcome-tag">Manufacturing/Healthcare</span>
+      </div>
+    </div>
+
+    <div class="module-card bg1">
+      <div class="module-header">
+        <div>
+          <div class="module-name">🧩 Linkage Box — Fun Linker</div>
+          <div class="module-desc">Build 6 different models: Bike, Chair, Tank, Rickshaw Frerris Wheel, Rope Swing, Holder. Each teaches shapes, patterns, and structural thinking.</div>
+        </div>
+        <span class="module-kit c1">Linkage</span>
+      </div>
+      <div class="module-outcomes">
+        <span class="outcome-tag">Shapes</span>
+        <span class="outcome-tag">Building patterns</span>
+        <span class="outcome-tag">Finding patterns</span>
+      </div>
+    </div>
+
+    <div class="module-card bg1">
+      <div class="module-header">
+        <div>
+          <div class="module-name">🪄 Linkage Box — Magic Straws</div>
+          <div class="module-desc">Build: Ball, Box, Kennel, Supermarket, Lantern, Rocket. Each one a different shape challenge — 3D thinking with colorful flexible straws.</div>
+        </div>
+        <span class="module-kit c1">Linkage</span>
+      </div>
+      <div class="module-outcomes">
+        <span class="outcome-tag">3D Shapes</span>
+        <span class="outcome-tag">Structural design</span>
+        <span class="outcome-tag">Pattern recognition</span>
+      </div>
+    </div>
+
+    <div class="module-card bg1">
+      <div class="module-header">
+        <div>
+          <div class="module-name">🧠 Linkage Box — Brain Blocks</div>
+          <div class="module-desc">Build: Sun Dial, Pyramid, Factory. More complex structures that teach geometry and spatial reasoning. The "factory" model introduces the idea of mechanical systems.</div>
+        </div>
+        <span class="module-kit c1">Linkage</span>
+      </div>
+      <div class="module-outcomes">
+        <span class="outcome-tag">Geometry</span>
+        <span class="outcome-tag">Spatial reasoning</span>
+        <span class="outcome-tag">Systems thinking</span>
+      </div>
+    </div>
+
+    <div class="module-card bg1">
+      <div class="module-header">
+        <div>
+          <div class="module-name">⚡ Block Based Construction Kit</div>
+          <div class="module-desc">Build MOVING models: Basic Car (linear motion), Giant Wheel (rotational motion), Swing (periodic motion), Power Press Machine, and a Waving Robot with a motor!</div>
+        </div>
+        <span class="module-kit c1">Block Kit</span>
+      </div>
+      <div class="module-outcomes">
+        <span class="outcome-tag">Linear motion</span>
+        <span class="outcome-tag">Rotational motion</span>
+        <span class="outcome-tag">Periodic motion</span>
+        <span class="outcome-tag">Teamwork</span>
+      </div>
+    </div>
+
+    <div class="module-card bg1">
+      <div class="module-header">
+        <div>
+          <div class="module-name">💡 Smart Circuit Kit</div>
+          <div class="module-desc">First introduction to electricity! Light up a bulb, spin a motor, make a torch light and a table fan. Uses a magnetic board — totally safe and visual.</div>
+        </div>
+        <span class="module-kit c1">Circuit</span>
+      </div>
+      <div class="module-outcomes">
+        <span class="outcome-tag">Basics of electricity</span>
+        <span class="outcome-tag">LED positive/negative</span>
+        <span class="outcome-tag">Motor applications</span>
+        <span class="outcome-tag">Switch working</span>
+      </div>
+    </div>
+
+    <div class="module-card bg1">
+      <div class="module-header">
+        <div>
+          <div class="module-name">🐱 Scratch Platform — Intro to Coding</div>
+          <div class="module-desc">Create a Scratch account. Drag and drop coding blocks to animate a sprite (character), make it move, change costumes. This is visual coding — like a video game for learning!</div>
+        </div>
+        <span class="module-kit c1">Scratch</span>
+      </div>
+      <div class="module-outcomes">
+        <span class="outcome-tag">Block-based coding</span>
+        <span class="outcome-tag">Animation basics</span>
+        <span class="outcome-tag">Creative thinking</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="project-block">
+    <div class="project-title">📦 4 Projects This Year</div>
+    <div class="project-theme">Project 1: Moving Constructions · Project 2: Circuit Experiments · Project 3: Scratch Animations · Project 4: Culminating Build Challenge</div>
+  </div>
+</div>
+</section>
+
+<!-- =========== GRADE 2 =========== -->
+<section class="grade-section">
+<div class="section" id="g2">
+  <div class="grade-header">
+    <div class="grade-title-wrap">
+      <div class="grade-label">Level Two</div>
+      <h2 class="grade-title">Grade 2</h2>
+    </div>
+    <div class="grade-line"></div>
+    <span class="grade-badge c2">🔁 Repeat & Reinforce</span>
+  </div>
+  <p style="color:var(--muted);margin-bottom:30px;font-size:0.9rem;">
+    <strong style="color:var(--white)">What's different from Grade 1?</strong> Grade 2 covers the same kits but the learning outcomes are richer — more STEM/Maths/Science connections. The Block Construction kit now explicitly teaches concepts like "teamwork", "creativity and innovation". The Scratch activities go deeper. Think of Grade 2 as Grade 1 with more understanding and less pure play.
+  </p>
+  <div class="modules-grid">
+    <div class="module-card bg2">
+      <div class="module-name">🧩 Same Kits, Deeper Understanding</div>
+      <div class="module-desc">Same Linkage Box, Block Kit, Smart Circuit, and Scratch — but now students are expected to EXPLAIN what they built and WHY it works. Science connections become explicit.</div>
+      <div class="module-outcomes"><span class="outcome-tag">STEM connections</span><span class="outcome-tag">Explanation skills</span><span class="outcome-tag">Deeper analysis</span></div>
+    </div>
+    <div class="module-card bg2">
+      <div class="module-name">🎡 Giant Wheel — Deeper Learning</div>
+      <div class="module-desc">Now students don't just build the Ferris Wheel — they must understand Circulation Motion AND Rotational Motion. They also learn teamwork, problem-solving, creativity.</div>
+      <div class="module-outcomes"><span class="outcome-tag">Rotational motion</span><span class="outcome-tag">Circulation motion</span><span class="outcome-tag">Manual dexterity</span><span class="outcome-tag">Innovation</span></div>
+    </div>
+    <div class="module-card bg2">
+      <div class="module-name">🐱 Scratch — 3 Activities</div>
+      <div class="module-desc">Introduction to Scratch, Animate the sprite, Dress up the sprite. New outcome: students learn how to attach code blocks logically to complete a working program.</div>
+      <div class="module-outcomes"><span class="outcome-tag">Code completion</span><span class="outcome-tag">Sprite animation</span><span class="outcome-tag">Costume changes</span></div>
+    </div>
+  </div>
+  <div class="project-block">
+    <div class="project-title">📦 4 Projects This Year</div>
+    <div class="project-theme">Same structure as Grade 1 but with stronger STEM/Science outcomes and more student explanation expected</div>
+  </div>
+</div>
+</section>
+
+<!-- =========== GRADE 3 =========== -->
+<section class="grade-section">
+<div class="section" id="g3">
+  <div class="grade-header">
+    <div class="grade-title-wrap">
+      <div class="grade-label">Level Three</div>
+      <h2 class="grade-title">Grade 3</h2>
+    </div>
+    <div class="grade-line"></div>
+    <span class="grade-badge c3">⚙️ Gears & Real Robots Begin</span>
+  </div>
+  <p style="color:var(--muted);margin-bottom:30px;font-size:0.9rem;">
+    <strong style="color:var(--white)">Big jump here!</strong> Grade 3 introduces REAL robots with motors and gears using the Mechatron kit. For the first time, students build a robot that actually drives! Paper circuits introduce real electronic components. Micro:Bit is introduced — a tiny programmable computer. And Scratch goes further with animation. This is when robotics starts feeling "real."
+  </p>
+  <div class="modules-grid">
+    <div class="module-card bg3">
+      <div class="module-name">🤖 Real Robots, ASIMO & NAO</div>
+      <div class="module-desc">Students study famous real robots — Honda's ASIMO and SoftBank's NAO. These are humanoid robots. This gives context: "This is where the journey leads."</div>
+      <div class="module-outcomes"><span class="outcome-tag">Real robot examples</span><span class="outcome-tag">Robotics history</span><span class="outcome-tag">Inspiration</span></div>
+    </div>
+    <div class="module-card bg3">
+      <div class="module-name">⚙️ Mechatron Kit — Gears & Motors</div>
+      <div class="module-desc">Build: Table Fan Bot (gears + fan blades), Robo Car (motors + wheels), Robo Crane (motor + wheels + gears). Now robots MOVE with real DC motors! Gears multiply and transfer force.</div>
+      <div class="module-outcomes"><span class="outcome-tag">Gear basics</span><span class="outcome-tag">Motor operation</span><span class="outcome-tag">Pattern recognition</span><span class="outcome-tag">Measurement</span></div>
+    </div>
+    <div class="module-card bg3">
+      <div class="module-name">📄 Paper Circuit Kit — UN Goal: Climate</div>
+      <div class="module-desc">Color and integrate electric circuits into paper designs: Table Lamp, Light Bulb, Rocket, Birthday Cake. Learn open/close circuits, series vs parallel circuits. Copper tape conducts electricity on paper — magical!</div>
+      <div class="module-outcomes"><span class="outcome-tag">Circuit design</span><span class="outcome-tag">Open/close circuit</span><span class="outcome-tag">Series circuit</span><span class="outcome-tag">Parallel circuit</span></div>
+    </div>
+    <div class="module-card bg3">
+      <div class="module-name">🖥️ Smart Circuit Kit</div>
+      <div class="module-desc">Light Up a Bulb, Spin a Motor, Torch Light, Table Fan. Now students understand circuit design concepts at a deeper level: electronic components and connections.</div>
+      <div class="module-outcomes"><span class="outcome-tag">Circuit components</span><span class="outcome-tag">LED properties</span><span class="outcome-tag">Motor applications</span></div>
+    </div>
+    <div class="module-card bg3">
+      <div class="module-name">🖥️ Micro:Bit — First Programmable Computer</div>
+      <div class="module-desc">Introduction to Micro:Bit board. Program it to: Display icons on LED matrix, Count skips/jumps (Counter project), Show random numbers when shaken (Dice!). Micro:Bit is the size of your palm and has LEDs, buttons, sensors built in.</div>
+      <div class="module-outcomes"><span class="outcome-tag">Physical computing</span><span class="outcome-tag">LED display</span><span class="outcome-tag">Counter program</span><span class="outcome-tag">Random numbers</span></div>
+    </div>
+    <div class="module-card bg3">
+      <div class="module-name">✏️ Tinker 'N' Design — 3D Pen</div>
+      <div class="module-desc">Use a 3D pen (like a hot glue gun that draws in 3D) to create: Magic shapes, Fruits, Spectacular Spectacles (glasses). First intro to 3D design thinking.</div>
+      <div class="module-outcomes"><span class="outcome-tag">Geometry</span><span class="outcome-tag">Measurement</span><span class="outcome-tag">3D patterns</span></div>
+    </div>
+    <div class="module-card bg3">
+      <div class="module-name">🐱 Scratch — Animate Your Name!</div>
+      <div class="module-desc">Students create an animation that blinks their name letter by letter. Also: Animate the sprite in all directions, Change costumes. Writing actual code blocks for sprites now.</div>
+      <div class="module-outcomes"><span class="outcome-tag">Name animation</span><span class="outcome-tag">Direction coding</span><span class="outcome-tag">Code writing</span></div>
+    </div>
+  </div>
+  <div class="project-block">
+    <div class="project-title">📦 4 Projects with UN SDG Themes</div>
+    <div class="project-theme">Project 1: Industry & Innovation (UN Goal 9) · Project 2: Climate Action (UN Goal 13) · Project 3: Good Health (UN Goal 3) · Project 4: Industry Innovation</div>
+  </div>
+</div>
+</section>
+
+<!-- =========== GRADE 4 =========== -->
+<section class="grade-section">
+<div class="section" id="g4">
+  <div class="grade-header">
+    <div class="grade-title-wrap">
+      <div class="grade-label">Level Four</div>
+      <h2 class="grade-title">Grade 4</h2>
+    </div>
+    <div class="grade-line"></div>
+    <span class="grade-badge c4">🧬 Engineering Thinking</span>
+  </div>
+  <p style="color:var(--muted);margin-bottom:30px;font-size:0.9rem;">
+    <strong style="color:var(--white)">What's new?</strong> Grade 4 adds the Robo-Soccer robot, a TV Remote model (IR LED), and the 3D Pen goes further with Table Lamp and Christmas Tree models. Python programming is introduced with "AI-Connect" platform. This is when computational thinking really kicks in.
+  </p>
+  <div class="modules-grid">
+    <div class="module-card bg4">
+      <div class="module-name">⚽ Mechatron — Robo Soccer</div>
+      <div class="module-desc">Build a soccer-playing robot by combining metal plates, motors, and wheels. It can kick a ball! Teaches measurement, pattern recognition, and how to place components.</div>
+      <div class="module-outcomes"><span class="outcome-tag">Motor placement</span><span class="outcome-tag">Component assembly</span><span class="outcome-tag">Pattern recognition</span></div>
+    </div>
+    <div class="module-card bg4">
+      <div class="module-name">📺 Smart Circuit — TV Remote & IR LED</div>
+      <div class="module-desc">Understand how a TV remote works! Build a TV Remote model, learn what an IR (Infrared) LED is, and how it sends invisible light signals. Remote Control Functionality is a real engineering concept.</div>
+      <div class="module-outcomes"><span class="outcome-tag">IR LED</span><span class="outcome-tag">Remote control</span><span class="outcome-tag">Troubleshooting</span></div>
+    </div>
+    <div class="module-card bg4">
+      <div class="module-name">🐍 Python Programming — AI Connect</div>
+      <div class="module-desc">First Python coding! Design geometric shapes (squares, triangles) using block-based Python. Then quadrilaterals, archery targets, and sky designs. Block-based means Python is shown visually — you're actually writing Python but with visual help.</div>
+      <div class="module-outcomes"><span class="outcome-tag">Python basics</span><span class="outcome-tag">Geometry in code</span><span class="outcome-tag">Pattern drawing</span><span class="outcome-tag">Measurements</span></div>
+    </div>
+    <div class="module-card bg4">
+      <div class="module-name">🖨️ 3D Printer — TinkerCAD</div>
+      <div class="module-desc">Introduction to 3D printing! Use TinkerCAD (free online software) to design objects. Then print them with a 3D Printer. Design a School Name Badge. Understand 2D vs 3D difference, elementary shapes in 3D.</div>
+      <div class="module-outcomes"><span class="outcome-tag">3D modeling software</span><span class="outcome-tag">2D vs 3D objects</span><span class="outcome-tag">Design & print</span></div>
+    </div>
+    <div class="module-card bg4">
+      <div class="module-name">🚁 Drone Introduction</div>
+      <div class="module-desc">Introduction to drone technology and how drones fly. Learn about aerodynamics, rotors, and flight. Not flying drones yet — understanding the principles.</div>
+      <div class="module-outcomes"><span class="outcome-tag">Drone technology</span><span class="outcome-tag">Aerodynamics</span><span class="outcome-tag">Flight principles</span></div>
+    </div>
+    <div class="module-card bg4">
+      <div class="module-name">🔌 Micro:Bit — Direction Blinking Arrows</div>
+      <div class="module-desc">New Micro:Bit project: Display flashing arrows in different directions. Teaches circuit design and construction, pattern display programming.</div>
+      <div class="module-outcomes"><span class="outcome-tag">Direction display</span><span class="outcome-tag">Circuit design</span><span class="outcome-tag">LED patterns</span></div>
+    </div>
+  </div>
+  <div class="project-block">
+    <div class="project-title">📦 4 Projects with UN SDG Themes</div>
+    <div class="project-theme">Project 1: Industry & Innovation · Project 2: Climate Action (Life Below Water) · Project 3: Good Health & Well-being · Project 4: Industry Innovation</div>
+  </div>
+</div>
+</section>
+
+<!-- =========== GRADE 5 =========== -->
+<section class="grade-section">
+<div class="section" id="g5">
+  <div class="grade-header">
+    <div class="grade-title-wrap">
+      <div class="grade-label">Level Five</div>
+      <h2 class="grade-title">Grade 5</h2>
+    </div>
+    <div class="grade-line"></div>
+    <span class="grade-badge c5">🔬 Sensors & Smarter Robots</span>
+  </div>
+  <p style="color:var(--muted);margin-bottom:30px;font-size:0.9rem;">
+    <strong style="color:var(--white)">Grade 5 is very similar to Grade 4</strong> but consolidated and reinforced. The same high-quality kits are used: Block Kit, Mechatron, Paper Circuit, Smart Circuit, Micro:Bit, 3D Pen, Python. The difference is that outcomes are more connected to advanced STEM — computational thinking, programming skills, engineering design thinking appear in the learning outcomes now.
+  </p>
+  <div class="modules-grid">
+    <div class="module-card bg5">
+      <div class="module-name">🤖 Waving Robot — Computational Thinking</div>
+      <div class="module-desc">Build a robot with waving hands using motor + links and joints. New outcome: Computational Thinking, Programming Skills, Creativity & Innovation, Engineering Design Thinking. This is preparing for Arduino coding next year.</div>
+      <div class="module-outcomes"><span class="outcome-tag">Computational thinking</span><span class="outcome-tag">Engineering design</span><span class="outcome-tag">Links & joints</span></div>
+    </div>
+    <div class="module-card bg5">
+      <div class="module-name">📡 Micro:Bit — 5 Activities</div>
+      <div class="module-desc">Display icons, Counter, Shaking Dice, Direction blinking arrows — PLUS Direction Blinking Arrows (new). Students become fluent in Micro:Bit programming at this level.</div>
+      <div class="module-outcomes"><span class="outcome-tag">MicroBit fluency</span><span class="outcome-tag">Sensor display</span><span class="outcome-tag">Pattern display</span></div>
+    </div>
+    <div class="module-card bg5">
+      <div class="module-name">🐍 Python AI Connect — More Projects</div>
+      <div class="module-desc">Crescent Moon design, Sky design, Archery Target, Geometrical Shapes I & II. Python shapes get more complex. Students now handle coordinates and multi-shape programs.</div>
+      <div class="module-outcomes"><span class="outcome-tag">Coordinate geometry</span><span class="outcome-tag">Complex shapes</span><span class="outcome-tag">Python proficiency</span></div>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- =========== GRADE 6 =========== -->
+<section class="grade-section">
+<div class="section" id="g6">
+  <div class="grade-header">
+    <div class="grade-title-wrap">
+      <div class="grade-label">Level Six</div>
+      <h2 class="grade-title">Grade 6</h2>
+    </div>
+    <div class="grade-line"></div>
+    <span class="grade-badge c1">⚡ Real Electronics Begins</span>
+  </div>
+  <p style="color:var(--muted);margin-bottom:30px;font-size:0.9rem;">
+    <strong style="color:var(--white)">This is a major level up!</strong> Grade 6 introduces Tinker Orbits — a kit with REAL electronic components: LDR sensors, IR sensors, laser modules, potentiometers. Students build circuits and program them. Newton's Laws of Motion are linked to mechanics. Arduino is introduced. 3D Printer projects and Drone introduction too. This grade separates hobbyists from engineers.
+  </p>
+  <div class="modules-grid">
+    <div class="module-card bg1">
+      <div class="module-name">⚙️ Mechanics — Newton's Laws</div>
+      <div class="module-desc">Study of motion and forces in physical systems. Introduction to Motor and Gear science. Connect to Newton's Laws of Motion and Energy Conservation Laws. Theory with real robot applications.</div>
+      <div class="module-outcomes"><span class="outcome-tag">Newton's Laws</span><span class="outcome-tag">Energy conservation</span><span class="outcome-tag">Force & motion</span></div>
+    </div>
+    <div class="module-card bg1">
+      <div class="module-name">🎛️ Tinker Orbits — 7 Components</div>
+      <div class="module-desc">Introduction to kit components. Build: Light Dimmer (Potentiometer controls LED brightness), Smart Morning Alarm (LDR sensor), Laser Beam system (Laser Module), Automatic Fan (IR sensor), Scribble Bot (Vibro motor). Each one is a real electronic project!</div>
+      <div class="module-outcomes"><span class="outcome-tag">LDR sensor</span><span class="outcome-tag">IR sensor</span><span class="outcome-tag">Laser module</span><span class="outcome-tag">Potentiometer</span><span class="outcome-tag">Programming</span></div>
+    </div>
+    <div class="module-card bg1">
+      <div class="module-name">💡 Micro:Bit — Sensor Projects</div>
+      <div class="module-desc">Name Badge (LED display), Clap Heart (Sound sensor — clap to flash heart!), Sunlight Sensor (LEDs turn on in dark), Temperature Sensor measuring, Line Follower Robot, Light Follower Robot. Micro:Bit now controls actual robots!</div>
+      <div class="module-outcomes"><span class="outcome-tag">Sound sensor</span><span class="outcome-tag">Light sensor</span><span class="outcome-tag">Line follower</span><span class="outcome-tag">Temperature sensor</span></div>
+    </div>
+    <div class="module-card bg1">
+      <div class="module-name">🔌 Basic Electronics Kit — Breadboard!</div>
+      <div class="module-desc">The breadboard is a key tool — it lets you connect components without soldering. Build: LED circuit, ON/OFF switch, Seven Segment Display (0-9 numbers), Automatic fan (IR sensor). This is fundamental electronics skill.</div>
+      <div class="module-outcomes"><span class="outcome-tag">Breadboard skills</span><span class="outcome-tag">Seven-segment display</span><span class="outcome-tag">IR sensor</span><span class="outcome-tag">Circuit design</span></div>
+    </div>
+    <div class="module-card bg1">
+      <div class="module-name">🖥️ Arduino UNO — Introduction</div>
+      <div class="module-desc">Introduction to Arduino UNO — a small microcontroller board used in most hobby robots worldwide. Blink an LED. Control LED with push button. Display numbers on Seven Segment. RGB Disco Light. These are "Hello World" level Arduino projects.</div>
+      <div class="module-outcomes"><span class="outcome-tag">Arduino UNO</span><span class="outcome-tag">Digital/Analog data</span><span class="outcome-tag">Sequential logic</span><span class="outcome-tag">RGB LED</span></div>
+    </div>
+    <div class="module-card bg1">
+      <div class="module-name">🖨️ 3D Printer — TinkerCAD Design</div>
+      <div class="module-desc">Introduction to 3D printing and designing. Modify objects on TinkerCAD. Design a School Name Badge. Design a House. Print both on a 3D Printer. Students experience the full design-to-print workflow.</div>
+      <div class="module-outcomes"><span class="outcome-tag">TinkerCAD mastery</span><span class="outcome-tag">3D design principles</span><span class="outcome-tag">Problem-solving</span></div>
+    </div>
+    <div class="module-card bg1">
+      <div class="module-name">🚁 Drone Introduction</div>
+      <div class="module-desc">How drones fly, drone technology basics, mechanical skills related to drone construction. Understanding aerodynamics and flight skills.</div>
+      <div class="module-outcomes"><span class="outcome-tag">Drone technology</span><span class="outcome-tag">Flight skills</span><span class="outcome-tag">Mechanical skills</span></div>
+    </div>
+    <div class="module-card bg1">
+      <div class="module-name">🐍 Python — AI Connect (More Advanced)</div>
+      <div class="module-desc">Geometric shapes, Arithmetic Operators, Print statements, Data types. Program to print a statement, understand data types, display week days. Python now goes beyond shapes into real programming concepts.</div>
+      <div class="module-outcomes"><span class="outcome-tag">Print statements</span><span class="outcome-tag">Data types</span><span class="outcome-tag">Arithmetic operators</span><span class="outcome-tag">Algebra</span></div>
+    </div>
+  </div>
+  <div class="project-block">
+    <div class="project-title">📦 6 Projects This Year (Most So Far!)</div>
+    <div class="project-theme">P1: Climate Action · P2: Sustainable Cities · P3: Good Health · P4: Good Health · P5: Good Health (3D) · P6: Industry Innovation</div>
+  </div>
+</div>
+</section>
+
+<!-- =========== GRADE 7 =========== -->
+<section class="grade-section">
+<div class="section" id="g7">
+  <div class="grade-header">
+    <div class="grade-title-wrap">
+      <div class="grade-label">Level Seven</div>
+      <h2 class="grade-title">Grade 7</h2>
+    </div>
+    <div class="grade-line"></div>
+    <span class="grade-badge c2">🛠️ Arduino + Real IoT Systems</span>
+  </div>
+  <p style="color:var(--muted);margin-bottom:30px;font-size:0.9rem;">
+    <strong style="color:var(--white)">Grade 7 goes deeper into Arduino</strong> and introduces real-world automation systems. The Tinker Orbits kit now includes block-based programming for the "brain" (controller). STEMBOT is introduced — a robot car that can follow lines, avoid obstacles, and respond to sensors. Helicopter model (Helibot) is built. Basic Electronics breadboard becomes more complex with Transistors and Mood Lights.
+  </p>
+  <div class="modules-grid">
+    <div class="module-card bg2">
+      <div class="module-name">🔌 Tinker Orbits — Block Based Programming</div>
+      <div class="module-desc">Program the Tinker Orbits "brain" using Block Based Coding to: Blink LED, Turn on light using switch, Alarm System (LDR + Laser), Scribble Bot, Helibot (helicopter model with motor + LED).</div>
+      <div class="module-outcomes"><span class="outcome-tag">Block-based coding</span><span class="outcome-tag">Alarm system</span><span class="outcome-tag">Sensor programming</span></div>
+    </div>
+    <div class="module-card bg2">
+      <div class="module-name">🤖 STEMBOT — Line Follower & Obstacle Avoider</div>
+      <div class="module-desc">The STEMBOT is an autonomous robot! It uses: IR sensors to follow a black line, Ultrasonic sensor to detect obstacles and steer away. Students program both behaviors. This is real autonomous robot programming!</div>
+      <div class="module-outcomes"><span class="outcome-tag">Line follower</span><span class="outcome-tag">Obstacle avoider</span><span class="outcome-tag">Ultrasonic sensor</span><span class="outcome-tag">Autonomous driving</span></div>
+    </div>
+    <div class="module-card bg2">
+      <div class="module-name">⚡ Basic Electronics — Transistors!</div>
+      <div class="module-desc">New components: Transistor (can amplify or switch electrical signals), RGB LED (Mood Light), Smart Water Level Monitor (transistors + buzzer + LED alert when water is full). Transistors are in every electronic device.</div>
+      <div class="module-outcomes"><span class="outcome-tag">Transistor basics</span><span class="outcome-tag">Touch-sensitive circuits</span><span class="outcome-tag">Water level monitoring</span><span class="outcome-tag">Analog electronics</span></div>
+    </div>
+    <div class="module-card bg2">
+      <div class="module-name">🖥️ Arduino Robotics Kit — Deeper</div>
+      <div class="module-desc">Intruder Alarm (LDR + Laser = motion detector!), Distance Measurement (Ultrasonic sensor), Car Parking Sensor (like real cars!), I2C LCD display (text display), Message on LCD. Building real IoT-like systems now.</div>
+      <div class="module-outcomes"><span class="outcome-tag">Intruder alarm</span><span class="outcome-tag">Distance measurement</span><span class="outcome-tag">LCD display</span><span class="outcome-tag">Parking sensor</span></div>
+    </div>
+    <div class="module-card bg2">
+      <div class="module-name">🖨️ 3D Printer — Advanced TinkerCAD</div>
+      <div class="module-desc">Introduction to 3D modeling software, modifying shapes and dimensions, designing a School Name Badge on TinkerCAD and printing it.</div>
+      <div class="module-outcomes"><span class="outcome-tag">3D modeling</span><span class="outcome-tag">Design principles</span><span class="outcome-tag">Creative design</span></div>
+    </div>
+    <div class="module-card bg2">
+      <div class="module-name">🐍 AI Connect — Calculator!</div>
+      <div class="module-desc">Build a calculator using Python block-based programming. Design geometric shapes, quadrilaterals. Arithmetic operators project. This is now real software development thinking.</div>
+      <div class="module-outcomes"><span class="outcome-tag">Calculator program</span><span class="outcome-tag">Arithmetic logic</span><span class="outcome-tag">Python intermediate</span></div>
+    </div>
+  </div>
+  <div class="project-block">
+    <div class="project-title">📦 4 Projects with UN SDG Themes</div>
+    <div class="project-theme">P1: Sustainable Cities (UN 11) · P2: Good Health (UN 3) · P3: Responsible Consumption (UN 12) · P4: Industry Innovation (UN 9)</div>
+  </div>
+</div>
+</section>
+
+<!-- =========== GRADE 8 =========== -->
+<section class="grade-section">
+<div class="section" id="g8">
+  <div class="grade-header">
+    <div class="grade-title-wrap">
+      <div class="grade-label">Level Eight</div>
+      <h2 class="grade-title">Grade 8</h2>
+    </div>
+    <div class="grade-line"></div>
+    <span class="grade-badge c3">🚗 Smart Systems & AI Intro</span>
+  </div>
+  <p style="color:var(--muted);margin-bottom:30px;font-size:0.9rem;">
+    <strong style="color:var(--white)">Grade 8 is a big maturity jump.</strong> Tinker Orbits PBL (Project-Based Learning) introduces smart systems: Gas Leakage Detector, Guest Notifier, Smart Bin that opens automatically. The Arduino kit now builds Pick and Place Tank — a robotic arm! And AI Connect introduces actual AI: Human vs Artificial Intelligence, sunglasses detection, mask detection, animal detection, pose detection. AI robotics begins!
+  </p>
+  <div class="modules-grid">
+    <div class="module-card bg3">
+      <div class="module-name">🏠 Tinker Orbits PBL — Smart Home</div>
+      <div class="module-desc">Build smart systems: Gas Leakage Detector (portable gas sensor), Guest Notifier (detects presence near gate), Smart Bin (opens lid when person approaches). These are real smart home IoT systems!</div>
+      <div class="module-outcomes"><span class="outcome-tag">IoT systems</span><span class="outcome-tag">Gas sensor</span><span class="outcome-tag">Presence detection</span><span class="outcome-tag">Smart automation</span></div>
+    </div>
+    <div class="module-card bg3">
+      <div class="module-name">🦾 Arduino — Pick & Place Tank</div>
+      <div class="module-desc">Construct a robotic car that picks up obstacles in front of it and places them aside. Then program it to perform this operation automatically. This is a real industrial robot arm concept scaled to student level.</div>
+      <div class="module-outcomes"><span class="outcome-tag">Robotic arm</span><span class="outcome-tag">Pick and place</span><span class="outcome-tag">Motion programming</span><span class="outcome-tag">Ratio & proportion</span></div>
+    </div>
+    <div class="module-card bg3">
+      <div class="module-name">🧠 AI Connect — Image Detection!</div>
+      <div class="module-desc">Human Intelligence vs Artificial Intelligence (conceptual). Then HANDS-ON: Sunglasses Detection (AI identifies if person wears glasses), Mask Detection, Animal Detection, Shape Detection, Pose Detection, Plot a Graph with data analysis. This is machine learning made accessible!</div>
+      <div class="module-outcomes"><span class="outcome-tag">AI vs Human intelligence</span><span class="outcome-tag">Object detection</span><span class="outcome-tag">Data handling</span><span class="outcome-tag">Pose detection</span><span class="outcome-tag">Graph plotting</span></div>
+    </div>
+    <div class="module-card bg3">
+      <div class="module-name">🤖 Arduino — Advanced Projects</div>
+      <div class="module-desc">Smart Power Saver (automatic street lights!), Obstacle Navigator Car, Line Follower Challenge, Light Chase Challenge (robot chases bright light). RGB Disco Light, LED Brightness Control.</div>
+      <div class="module-outcomes"><span class="outcome-tag">Automatic street light</span><span class="outcome-tag">Light follower</span><span class="outcome-tag">Sensor automation</span></div>
+    </div>
+    <div class="module-card bg3">
+      <div class="module-name">🖨️ 3D Printer + Drone</div>
+      <div class="module-desc">3D Printer: Introduction, modify objects, school name badge. Drone: Introduction to drone and its flying process. Students understand both physical design and aerial technology.</div>
+      <div class="module-outcomes"><span class="outcome-tag">3D modeling</span><span class="outcome-tag">Drone basics</span><span class="outcome-tag">Design thinking</span></div>
+    </div>
+  </div>
+  <div class="project-block">
+    <div class="project-title">📦 4 Projects with UN SDG Themes</div>
+    <div class="project-theme">P1: Sustainable Cities (UN 11) · P2: Good Health (UN 3) · P3: Responsible Consumption (UN 12) · P4: Industry Innovation (UN 9)</div>
+  </div>
+</div>
+</section>
+
+<!-- =========== GRADE 9 =========== -->
+<section class="grade-section">
+<div class="section" id="g9">
+  <div class="grade-header">
+    <div class="grade-title-wrap">
+      <div class="grade-label">Level Nine</div>
+      <h2 class="grade-title">Grade 9</h2>
+    </div>
+    <div class="grade-line"></div>
+    <span class="grade-badge c4">🎸 Advanced Arduino & AI Detection</span>
+  </div>
+  <p style="color:var(--muted);margin-bottom:30px;font-size:0.9rem;">
+    <strong style="color:var(--white)">Grade 9 is where projects become impressive.</strong> Tinker Orbits PBL introduces: Smart Guitar, Solar Tracker, Railway Crossing model, Smart Watch. Arduino Robotics adds Dancing Robot, Bluetooth Controlled Car (phone control!). 3D Printer includes House Design. AI Connect repeats image detection from Grade 8 — reinforcing it. The 4-Wheel Robotic Kit appears for the first time.
+  </p>
+  <div class="modules-grid">
+    <div class="module-card bg4">
+      <div class="module-name">🎸 Tinker Orbits PBL — Impressive Projects</div>
+      <div class="module-desc">Smart Guitar (plays sound by sensing string distance!), Solar Tracker (tracks sun direction), Railway Crossing (auto gate opens/closes for trains), Smart Watch (displays info + responds to environment). Real-world engineering scaled to student level.</div>
+      <div class="module-outcomes"><span class="outcome-tag">Solar tracking</span><span class="outcome-tag">Force & motion</span><span class="outcome-tag">Smart systems</span><span class="outcome-tag">Algebra</span></div>
+    </div>
+    <div class="module-card bg4">
+      <div class="module-name">📱 Arduino — Bluetooth Controlled Car!</div>
+      <div class="module-desc">Build a car robot and control its movements using a Mobile Phone via Bluetooth. This is like a real RC car but you built it and programmed it yourself. Also: Dancing Robot (moves on programmed path), Automatic Street Light (sensor automation).</div>
+      <div class="module-outcomes"><span class="outcome-tag">Bluetooth communication</span><span class="outcome-tag">Phone control</span><span class="outcome-tag">Path programming</span><span class="outcome-tag">Automation</span></div>
+    </div>
+    <div class="module-card bg4">
+      <div class="module-name">🏎️ 4-Wheel Robotic Kit — New!</div>
+      <div class="module-desc">A 4-wheel drive robotic platform. Build: Line Follower Robot, Obstacle Avoider Robot, Bluetooth Controlled Car, Pick and Place Tank Assembly + Coding. More powerful and precise than previous robot kits.</div>
+      <div class="module-outcomes"><span class="outcome-tag">4-wheel drive</span><span class="outcome-tag">Autonomous navigation</span><span class="outcome-tag">Bluetooth control</span><span class="outcome-tag">Pick & place</span></div>
+    </div>
+    <div class="module-card bg4">
+      <div class="module-name">🤖 STEMBOT — Auto Pose Robot!</div>
+      <div class="module-desc">New STEMBOT project: Auto Pose Robot — control the robot by various human body postures. Uses pose detection AI. Also: Line Follower, Obstacle Avoider (reinforcing from Grade 7/8).</div>
+      <div class="module-outcomes"><span class="outcome-tag">Pose detection</span><span class="outcome-tag">Body control</span><span class="outcome-tag">Programming skills</span><span class="outcome-tag">Sensor tech</span></div>
+    </div>
+    <div class="module-card bg4">
+      <div class="module-name">🏠 3D Printer — House Design</div>
+      <div class="module-desc">Design a House on TinkerCAD and print it using 3D Printer. Students now go through the entire: concept → 3D design → print → iterate workflow. School Name Badge and House both printed this grade.</div>
+      <div class="module-outcomes"><span class="outcome-tag">Architectural design</span><span class="outcome-tag">3D modeling</span><span class="outcome-tag">Creativity</span></div>
+    </div>
+    <div class="module-card bg4">
+      <div class="module-name">🧠 AI Connect — Full AI Detection Suite</div>
+      <div class="module-desc">Human vs AI intelligence, Sunglasses detection, Mask detection, Animal detection, Graph plotting, Shape detection, Pose detection. Now with daily life example connections added to each activity.</div>
+      <div class="module-outcomes"><span class="outcome-tag">AI detection</span><span class="outcome-tag">Machine learning</span><span class="outcome-tag">Data analysis</span><span class="outcome-tag">Statistics</span></div>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- =========== GRADE 10 =========== -->
+<section class="grade-section">
+<div class="section" id="g10">
+  <div class="grade-header">
+    <div class="grade-title-wrap">
+      <div class="grade-label">Level Ten</div>
+      <h2 class="grade-title">Grade 10</h2>
+    </div>
+    <div class="grade-line"></div>
+    <span class="grade-badge c5">🔧 Complete Engineering Systems</span>
+  </div>
+  <p style="color:var(--muted);margin-bottom:30px;font-size:0.9rem;">
+    <strong style="color:var(--white)">Grade 10 consolidates and expands everything.</strong> The curriculum includes all the kits from Grades 7-9 with even more depth. The 4-Wheel Kit adds Line Follower and Obstacle Avoider. The 3D Printer now includes a "Design a House" full project. Micro:Bit adds Range Indicator and Presence Indicator — more advanced sensor use. LED Brightness Control with code is introduced in Arduino.
+  </p>
+  <div class="modules-grid">
+    <div class="module-card bg5">
+      <div class="module-name">📡 Micro:Bit — Range & Presence Indicators</div>
+      <div class="module-desc">Range Indicator: display distance between obstacle and robot on LED display. Presence Indicator: identify if a person is in the room and control appliances. These are real smart building automation concepts.</div>
+      <div class="module-outcomes"><span class="outcome-tag">Distance display</span><span class="outcome-tag">Presence detection</span><span class="outcome-tag">Appliance control</span><span class="outcome-tag">Number system</span></div>
+    </div>
+    <div class="module-card bg5">
+      <div class="module-name">🌟 Arduino — Complete Project Suite</div>
+      <div class="module-desc">LED Brightness Control (PWM programming), Smart Power Saver Street Light, Automatic Lights, Bluetooth Controlled Car, Dancing Robot, Line Follower, Obstacle Avoider, Pick & Place Tank. Full suite of 10+ Arduino projects.</div>
+      <div class="module-outcomes"><span class="outcome-tag">PWM control</span><span class="outcome-tag">Street automation</span><span class="outcome-tag">Full robot suite</span></div>
+    </div>
+    <div class="module-card bg5">
+      <div class="module-name">🏠 3D Printer — Complete Workflow</div>
+      <div class="module-desc">Introduction to 3D printing history, TinkerCAD object manipulation, school name badge, house design — all printed. Students have the complete design → print workflow mastered by end of Grade 10.</div>
+      <div class="module-outcomes"><span class="outcome-tag">3D modeling mastery</span><span class="outcome-tag">Design thinking</span><span class="outcome-tag">Print workflow</span></div>
+    </div>
+    <div class="module-card bg5">
+      <div class="module-name">🧠 AI Connect + Python</div>
+      <div class="module-desc">Full AI detection suite plus Python programming. All image detection projects (sunglasses, masks, animals, shapes, poses) with deeper data handling and statistical analysis.</div>
+      <div class="module-outcomes"><span class="outcome-tag">Full AI suite</span><span class="outcome-tag">Statistics</span><span class="outcome-tag">Data analysis</span></div>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- =========== GRADE 11 =========== -->
+<section class="grade-section">
+<div class="section" id="g11">
+  <div class="grade-header">
+    <div class="grade-title-wrap">
+      <div class="grade-label">Level Eleven</div>
+      <h2 class="grade-title">Grade 11</h2>
+    </div>
+    <div class="grade-line"></div>
+    <span class="grade-badge c1">🧠 Logic Gates & ML Robots</span>
+  </div>
+  <p style="color:var(--muted);margin-bottom:30px;font-size:0.9rem;">
+    <strong style="color:var(--white)">Grade 11 introduces Logic Gates</strong> — the foundation of all computing. AND, OR, NOT gates are used to control real circuits. STEMBOT now has Voice Control Robot (ML-based), Auto Pose Robot, Traffic Light Controller (AI/ML), Smart Direction Controller, Gesture Control Robot. Arduino adds Servo Motor Control, Wireless Notice Board, LCD message display. This is senior-level engineering.
+  </p>
+  <div class="modules-grid">
+    <div class="module-card bg1">
+      <div class="module-name">🔮 Logic Gates — OR, NOT Gates</div>
+      <div class="module-desc">Door Bell using OR Gate (either button rings bell). Device control using NOT Gate (opposite logic). Anti-Theft System (circuit sounds alarm if burglar enters). Logic Gates are the building blocks of ALL computers and processors.</div>
+      <div class="module-outcomes"><span class="outcome-tag">Logic gates</span><span class="outcome-tag">OR gate</span><span class="outcome-tag">NOT gate</span><span class="outcome-tag">Circuitry concepts</span></div>
+    </div>
+    <div class="module-card bg1">
+      <div class="module-name">🗣️ STEMBOT — Voice Control Robot!</div>
+      <div class="module-desc">Make a Machine Learning based voice controlled robot that follows spoken instructions. Also: Auto Pose Robot (body posture), Traffic Light Controller (stops/moves based on traffic light AI), Smart Direction Controller (senses arrow direction and moves that way), Gesture Control Robot (trained with gestures).</div>
+      <div class="module-outcomes"><span class="outcome-tag">Voice control</span><span class="outcome-tag">ML training</span><span class="outcome-tag">Gesture recognition</span><span class="outcome-tag">Traffic AI</span></div>
+    </div>
+    <div class="module-card bg1">
+      <div class="module-name">🖥️ Arduino — Servo & Wireless</div>
+      <div class="module-desc">Servo Motor Control (precise angle control with code), Wireless Notice Board (send message from phone to computer display via Bluetooth), Message Display on LCD, Remote Controlled LED (TSOP). New concepts: PWM for servo, wireless communication.</div>
+      <div class="module-outcomes"><span class="outcome-tag">Servo motor</span><span class="outcome-tag">PWM</span><span class="outcome-tag">Wireless communication</span><span class="outcome-tag">LCD display</span></div>
+    </div>
+    <div class="module-card bg1">
+      <div class="module-name">🏠 Tinker Orbits PBL — Smart City Systems</div>
+      <div class="module-desc">Smart Parking System, Distance Controlled Device System, Smart Watch (NOT Gate), Smart Lamp (multi-color, brightness controlled), Automatic Pet Feeder, Smart Bin, Guest Notifier. Building a complete smart ecosystem.</div>
+      <div class="module-outcomes"><span class="outcome-tag">Smart city</span><span class="outcome-tag">Automation systems</span><span class="outcome-tag">IoT ecosystem</span></div>
+    </div>
+    <div class="module-card bg1">
+      <div class="module-name">🧠 AI Connect — Machine Learning Focus</div>
+      <div class="module-desc">Shape Detection with "how to train model" outcome. Pose Detection with ML training. All detection projects now explicitly linked to Machine Learning concepts and probability. Students understand HOW AI learns, not just that it works.</div>
+      <div class="module-outcomes"><span class="outcome-tag">ML model training</span><span class="outcome-tag">Probability</span><span class="outcome-tag">AI applications</span></div>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- =========== GRADE 12 =========== -->
+<section class="grade-section">
+<div class="section" id="g12">
+  <div class="grade-header">
+    <div class="grade-title-wrap">
+      <div class="grade-label">Level Twelve — Final</div>
+      <h2 class="grade-title">Grade 12</h2>
+    </div>
+    <div class="grade-line"></div>
+    <span class="grade-badge c2">🏁 College-Ready Engineering</span>
+  </div>
+  <p style="color:var(--muted);margin-bottom:30px;font-size:0.9rem;">
+    <strong style="color:var(--white)">The final year — Grade 12 is the most comprehensive.</strong> All skills come together. Tinker Orbits + Micro:Bit + STEMBOT + Arduino Robotics + 3D Printer + AI Connect all in one year. Advanced Arduino: Servo control, LCD display, LED Brightness, Automatic Street Light. STEMBOT: full intelligent robot suite. AI: Machine Learning with probability. Students completing Grade 12 are ready for engineering college programs.
+  </p>
+  <div class="modules-grid">
+    <div class="module-card bg2">
+      <div class="module-name">🔮 Tinker Orbits — Logic Gates Mastery</div>
+      <div class="module-desc">Same as Grade 11 but with deeper outcomes — now electrostatics is added as a learning outcome. Light Intensity control, Anti-Theft System, Door Bell (OR Gate), Device Control (NOT Gate), all reinforced with Grade 12 physics connections.</div>
+      <div class="module-outcomes"><span class="outcome-tag">Logic gates mastery</span><span class="outcome-tag">Electrostatics</span><span class="outcome-tag">Circuit concepts</span></div>
+    </div>
+    <div class="module-card bg2">
+      <div class="module-name">🤖 STEMBOT — Full Intelligent Robot Suite</div>
+      <div class="module-desc">Light Follower, Voice Control Robot, Auto Pose Robot, Traffic Light Controller, Smart Direction Controller, Gesture Control Robot. By Grade 12, students have built 6 different types of intelligent robots using sensors, ML, and AI.</div>
+      <div class="module-outcomes"><span class="outcome-tag">6 robot types</span><span class="outcome-tag">AI/ML integration</span><span class="outcome-tag">Sensor mastery</span><span class="outcome-tag">Computational thinking</span></div>
+    </div>
+    <div class="module-card bg2">
+      <div class="module-name">⚡ Arduino Robotics — Senior Level</div>
+      <div class="module-desc">Car Parking Sensor, Servo Motor Control, Wireless Notice Board, Message on LCD, Remote Controlled LED, Smart Power Saver, LED Brightness Control, Automatic Street Light. All tied to current electricity, vectors, and linear programming outcomes.</div>
+      <div class="module-outcomes"><span class="outcome-tag">Servo control</span><span class="outcome-tag">Wireless systems</span><span class="outcome-tag">Current electricity</span><span class="outcome-tag">Vectors</span></div>
+    </div>
+    <div class="module-card bg2">
+      <div class="module-name">🏎️ 4-Wheel Robotics — Full Suite</div>
+      <div class="module-desc">Line Follower, Obstacle Avoider, Bluetooth Controlled Car, Pick and Place Tank Assembly and Coding. All tied to algebra, vectors, linear programming, and electronic devices — deep interdisciplinary connections.</div>
+      <div class="module-outcomes"><span class="outcome-tag">Algebra</span><span class="outcome-tag">Vectors</span><span class="outcome-tag">Linear programming</span><span class="outcome-tag">Electronic devices</span></div>
+    </div>
+    <div class="module-card bg2">
+      <div class="module-name">🖨️ 3D Printer — House Design & School Badge</div>
+      <div class="module-desc">Complete 3D printing mastery: TinkerCAD design, object manipulation, school name badge, house design. Decision making and design thinking tied to "Understanding the Complexity" as a learning outcome.</div>
+      <div class="module-outcomes"><span class="outcome-tag">Design mastery</span><span class="outcome-tag">Decision making</span><span class="outcome-tag">Complexity thinking</span></div>
+    </div>
+    <div class="module-card bg2">
+      <div class="module-name">🧠 AI Connect — ML & Probability</div>
+      <div class="module-desc">Human vs AI Intelligence, Sunglasses Detection, Mask Detection, Animal Detection, Graph Plotting (Linear Programming), Shape Detection (ML + probability), Pose Detection (ML + probability). By Grade 12, students understand training models and probability-based AI.</div>
+      <div class="module-outcomes"><span class="outcome-tag">ML model training</span><span class="outcome-tag">Probability</span><span class="outcome-tag">Linear programming</span><span class="outcome-tag">AI applications</span></div>
+    </div>
+  </div>
+  <div class="project-block">
+    <div class="project-title">🏆 Grade 12 — You Are College-Ready in Robotics!</div>
+    <div class="project-theme">By completing Grade 12, students have built 20+ robots, programmed in Scratch/Python/Arduino C++, designed 3D objects, trained ML models, and understand AI. This is equivalent to a pre-engineering STEM certification.</div>
+  </div>
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>STEMROBO Curriculum Guide · Grade 1–12 · Explained for Beginners · Prepared with Claude AI</p>
+  <p style="margin-top:8px;font-size:0.65rem;color:#555">This guide is based on the official STEMROBO curriculum PDF. All kit names and activities belong to STEMROBO.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
